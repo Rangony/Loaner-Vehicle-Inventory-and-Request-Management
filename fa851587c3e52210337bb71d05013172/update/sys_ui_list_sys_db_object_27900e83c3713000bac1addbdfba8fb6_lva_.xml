@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" table="sys_security_acl" version="2" view="lva_">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>name</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>e7b36a3e83826a10fc9ff0ffeeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>operation</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>ebb36a3e83826a10fc9ff0ffeeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>type</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>efb36a3e83826a10fc9ff0ffeeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>active</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>e3b36a3e83826a10fc9ff0ffeeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>e7b36a3e83826a10fc9ff0ffeeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="sys_security_acl" element="NULL" name="sys_security_acl" parent="sys_db_object" relationship="27900e83c3713000bac1addbdfba8fb6" sys_domain="global" view="a3a36a3e83826a10fc9ff0ffeeaad342">6fb36a3e83826a10fc9ff0ffeeaad3b9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_id>ebb36a3e83826a10fc9ff0ffeeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>sys_security_acl</name>
+            <parent>sys_db_object</parent>
+            <position/>
+            <relationship display_value="Table Access Controls">27900e83c3713000bac1addbdfba8fb6</relationship>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-14 07:54:16</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6fb36a3e83826a10fc9ff0ffeeaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_security_acl</sys_name>
+            <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1470651_lva">fa851587c3e52210337bb71d05013172</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Vehicle Request and Inventory">fa851587c3e52210337bb71d05013172</sys_scope>
+            <sys_update_name>sys_ui_list_sys_db_object_27900e83c3713000bac1addbdfba8fb6_lva_</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-14 07:54:16</sys_updated_on>
+            <sys_user/>
+            <view display_value="LVA " name="lva_">a3a36a3e83826a10fc9ff0ffeeaad342</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

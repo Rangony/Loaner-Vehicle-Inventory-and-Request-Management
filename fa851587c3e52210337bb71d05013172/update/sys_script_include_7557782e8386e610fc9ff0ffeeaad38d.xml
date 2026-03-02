@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1470651_lva.SetLocation</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SetLocation</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SetLocation = Class.create();
+SetLocation.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    officeLocation: function() {
+        var userId = this.getParameter('sysparm_user_sys_id');
+        if (!userId) {
+            return JSON.stringify({ office: '' });
+        }
+
+        var grUser = new GlideRecord('sys_user');
+        grUser.addQuery('sys_id', userId);
+        grUser.query();
+
+        var location = '';
+        if (grUser.next()) {
+            location = grUser.getValue('location');
+        }
+
+        return JSON.stringify({ office: location });
+    },
+
+    type: 'SetLocation'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-13 06:06:07</sys_created_on>
+        <sys_id>7557782e8386e610fc9ff0ffeeaad38d</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>SetLocation</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1470651_lva">fa851587c3e52210337bb71d05013172</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">fa851587c3e52210337bb71d05013172</sys_scope>
+        <sys_update_name>sys_script_include_7557782e8386e610fc9ff0ffeeaad38d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-21 23:54:34</sys_updated_on>
+    </sys_script_include>
+</record_update>

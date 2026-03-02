@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_suggestion_reader_group">
+    <sys_suggestion_reader_group action="INSERT_OR_UPDATE">
+        <click_in_mode>true</click_in_mode>
+        <context_config_id/>
+        <limit>5</limit>
+        <order>100</order>
+        <section_header>Recent searches</section_header>
+        <suggestion_type>Recent Search Reader Group for </suggestion_type>
+        <sys_class_name>sys_suggestion_reader_group</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-25 08:01:07</sys_created_on>
+        <sys_id>43cecb5a83d6aa50fc9ff0ffeeaad316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Recent Search Reader Group for </sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1470651_lva">fa851587c3e52210337bb71d05013172</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">fa851587c3e52210337bb71d05013172</sys_scope>
+        <sys_update_name>sys_suggestion_reader_group_43cecb5a83d6aa50fc9ff0ffeeaad316</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-25 08:01:07</sys_updated_on>
+    </sys_suggestion_reader_group>
+</record_update>
